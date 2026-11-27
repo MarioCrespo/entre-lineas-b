@@ -1,0 +1,23 @@
+{
+  "name": "Entre líneas · Tarjetas de Literatura",
+  "short_name": "Entre líneas B",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#171821",
+  "icons": [
+    {
+      "src": "icons/cartas-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/cartas-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

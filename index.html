@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171821" media="(prefers-color-scheme: dark)">
+  <title>Entre líneas · Literatura</title>
+  <link rel="icon" href="icons/cartas.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/cartas-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Entre líneas B">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="tarjetas.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <main>
+    <header><img src="icons/cartas.svg" width="38" height="38" alt=""><strong>Entre líneas</strong><span>Literatura</span></header>
+    <section id="home">
+      <h1>Elige tu mazo<span>.</span></h1>
+      <p class="intro">¿Qué repasamos hoy?</p>
+      <div class="mode-wrap">
+        <span class="mode-caption" id="homeModeLabel">Modo de repaso</span>
+        <div id="homeMode" class="mode-switch" role="group" aria-labelledby="homeModeLabel">
+          <button type="button" data-mode="normal" aria-pressed="true">Concepto → definición</button>
+          <button type="button" data-mode="reverse" aria-pressed="false">Definición → concepto</button>
+          <button type="button" data-mode="mixed" aria-pressed="false">🔀 Mezclado</button>
+        </div>
+      </div>
+      <div id="decks"></div>
+      <button id="reset" type="button" class="reset">🧹 Borrar mi progreso</button>
+      <p id="resetDone" class="reset-done" role="status" hidden>Progreso borrado. ¡Hoja en blanco!</p>
+      <p id="storageNotice" class="storage-notice" hidden>El progreso solo se conservará durante esta sesión.</p>
+    </section>
+    <section id="study" hidden>
+      <nav>
+        <button class="back" type="button">← Mazos</button>
+        <span id="count" class="count-pill"></span>
+      </nav>
+      <div class="study-head">
+        <h1 id="deckTitle" class="small"></h1>
+        <div id="mode" class="mode-switch" role="group" aria-label="Modo de repaso">
+          <button type="button" data-mode="normal" aria-pressed="true">Concepto → definición</button>
+          <button type="button" data-mode="reverse" aria-pressed="false">Definición → concepto</button>
+          <button type="button" data-mode="mixed" aria-pressed="false">🔀 Mezclado</button>
+        </div>
+      </div>
+      <progress id="progress" aria-label="Progreso de la ronda"></progress>
+      <div class="stage">
+        <div class="stack-card stack-3" aria-hidden="true"></div>
+        <div class="stack-card stack-2" aria-hidden="true"></div>
+        <div class="stack-card stack-1" aria-hidden="true"></div>
+        <div id="card" tabindex="0" role="button" aria-describedby="hint">
+          <div class="flip">
+            <div class="face front"></div>
+            <div class="face rear"></div>
+          </div>
+          <div class="swipe-overlay" aria-hidden="true">
+            <div class="swipe-tint"></div>
+            <span class="stamp stamp-know">¡ME LA SÉ!</span>
+            <span class="stamp stamp-miss">NI IDEA</span>
+          </div>
+        </div>
+        <div id="cardHint" class="card-hint" aria-hidden="true" hidden>
+          <span class="card-hint-step"><span class="hint-flip-icon"></span>Toca para girar</span>
+          <span class="card-hint-sep">·</span>
+          <span class="card-hint-step">Lánzala <span class="hint-dir"><span class="hint-left">←</span> <span class="hint-right">→</span></span></span>
+        </div>
+      </div>
+      <p id="feedback" role="status" aria-live="polite"></p>
+      <div class="actions">
+        <button id="miss" type="button" class="pile pile-miss">😵 No me la sé · 0</button>
+        <button id="know" type="button" class="pile pile-know">😎 Me la sé · 0</button>
+      </div>
+      <p id="hint">Toca la carta para girar · Desliza o pulsa un montón</p>
+    </section>
+    <section id="end" hidden>
+      <nav><button class="back" type="button">← Mazos</button></nav>
+      <div class="finish">
+        <span class="spark" id="endSpark" aria-hidden="true">✦</span>
+        <p id="endDeck"></p>
+        <p id="endBadge" class="end-badge" hidden>100 % · Sin fallos</p>
+        <h1 id="endTitle">¡Mazo<br>terminado!</h1>
+        <p id="summary"></p>
+        <p id="endMessage" class="end-message"></p>
+      </div>
+      <button id="retry" type="button">Repasar solo las que no me sé</button>
+      <button id="restart" type="button">Empezar de nuevo</button>
+    </section>
+  </main>
+</body>
+</html>
