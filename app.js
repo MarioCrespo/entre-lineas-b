@@ -4,17 +4,17 @@ const $ = selector => document.querySelector(selector);
 const card = $('#card');
 const confettiCanvas = $('#confetti');
 const decks = new Map([
-  ['Figuras retóricas', ['“', '#c7b9ff']],
-  ['Métrica', ['≋', '#ffb59f']],
-  ['Estrofas', ['¶', '#98e1cb']],
-  ['Tópicos literarios', ['Æ', '#ffda87']]
+  ['Figuras retóricas', ['“', '#6d4ae0']],
+  ['Métrica', ['≋', '#c2410c']],
+  ['Estrofas', ['¶', '#0f766e']],
+  ['Tópicos literarios', ['Æ', '#1d4ed8']]
 ]);
 // Mazos especiales: no son temas del libro, se forman con las tarjetas de todos los temas.
 const ALL_DECK = 'Todas las cartas';
 const DOUBT_DECK = 'Mi taco de dudas';
 const specialDecks = new Map([
-  [ALL_DECK, ['★', '#aaceff']],
-  [DOUBT_DECK, ['?', '#f3bada']]
+  [ALL_DECK, ['★', '#a21caf']],
+  [DOUBT_DECK, ['?', '#be123c']]
 ]);
 const deckInfo = name => decks.get(name) || specialDecks.get(name);
 const OK_TO_LEAVE = 2; // aciertos seguidos para salir del taco de dudas
@@ -157,8 +157,8 @@ function launchConfetti(tier) {
 
   const perfect = tier === 'perfect';
   const colors = perfect
-    ? ['#d8f78c', '#ffda87', '#c7b9ff', '#ffb59f', '#98e1cb', '#aaceff', '#f3bada']
-    : ['#c7b9ff', '#ffb59f', '#98e1cb', '#aaceff', '#ffda87', '#f3bada'];
+    ? ['#ffd166', '#b6a6ff', '#6d4ae0', '#ff8fab', '#5be49b', '#7cc4ff', '#ffffff']
+    : ['#b6a6ff', '#6d4ae0', '#ff8fab', '#5be49b', '#7cc4ff', '#ffd166'];
   const pieces = [];
   function addBurst(originX, originY, baseAngle, spread, speedMin, speedMax, count) {
     for (let i = 0; i < count; i++) {
@@ -478,8 +478,8 @@ function showSwipeEffect(known, intensity = 1) {
   card.classList.toggle('is-miss', !known);
   const alpha = (intensity * 0.34).toFixed(3);
   $('.swipe-tint').style.backgroundColor = known
-    ? 'rgba(108, 208, 141, ' + alpha + ')'
-    : 'rgba(248, 138, 134, ' + alpha + ')';
+    ? 'rgba(34, 197, 94, ' + alpha + ')'
+    : 'rgba(244, 63, 94, ' + alpha + ')';
   const stampOpacity = Math.min(1, intensity * 1.25).toFixed(3);
   const stampScale = (0.82 + intensity * 0.22).toFixed(3);
   const knowStamp = $('.stamp-know');
