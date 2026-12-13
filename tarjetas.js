@@ -925,6 +925,19 @@ const TARJETAS = [
     "estrofa": "Pareado"
   },
   {
+    "id": "poe-samaniego-lechera",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "La lechera",
+    "esquema": "11A 11A",
+    "poema": "No anheles impaciente el bien futuro:\nmira que ni el presente está seguro.",
+    "definicion": "Pareado (moraleja de la fábula). Dos endecasílabos con rima consonante: futuro – seguro (-uro).",
+    "ejemplo": "",
+    "autor": "Félix María de Samaniego",
+    "truco": "",
+    "estrofa": "Pareado"
+  },
+  {
     "id": "poe-popular-casamiento",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -938,19 +951,6 @@ const TARJETAS = [
     "estrofa": "Tercetillo"
   },
   {
-    "id": "poe-lope-violante",
-    "mazo": "Poemas: ¿qué rima tiene?",
-    "grupo": "¿Qué rima tiene?",
-    "nombre": "Un soneto me manda hacer Violante",
-    "esquema": "11A 11B 11B 11A",
-    "poema": "Un soneto me manda hacer Violante,\nque en mi vida me he visto en tanto aprieto;\ncatorce versos dicen que es soneto:\nburla burlando van los tres delante.",
-    "definicion": "Cuarteto. Rima consonante abrazada: Violante – delante (-ante) y aprieto – soneto (-eto).",
-    "ejemplo": "",
-    "autor": "Lope de Vega",
-    "truco": "",
-    "estrofa": "Cuarteto"
-  },
-  {
     "id": "poe-quevedo-nariz",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -958,6 +958,19 @@ const TARJETAS = [
     "esquema": "11A 11B 11B 11A",
     "poema": "Érase un hombre a una nariz pegado,\nérase una nariz superlativa,\nérase una nariz sayón y escriba,\nérase un peje espada muy barbado.",
     "definicion": "Cuarteto. Rima consonante abrazada: pegado – barbado (-ado) y superlativa – escriba (-iba: la b y la v suenan igual).",
+    "ejemplo": "",
+    "autor": "Francisco de Quevedo",
+    "truco": "",
+    "estrofa": "Cuarteto"
+  },
+  {
+    "id": "poe-quevedo-mire-los-muros",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Miré los muros de la patria mía",
+    "esquema": "11A 11B 11B 11A",
+    "poema": "Miré los muros de la patria mía,\nsi un tiempo fuertes, ya desmoronados,\nde la carrera de la edad cansados,\npor quien caduca ya su valentía.",
+    "definicion": "Cuarteto. Rima consonante abrazada: mía – valentía (-ía) y desmoronados – cansados (-ados).",
     "ejemplo": "",
     "autor": "Francisco de Quevedo",
     "truco": "",
@@ -1003,6 +1016,19 @@ const TARJETAS = [
     "estrofa": "Redondilla"
   },
   {
+    "id": "poe-zorrilla-don-juan",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Don Juan Tenorio",
+    "esquema": "8a 8b 8b 8a",
+    "poema": "¡Ah! ¿No es cierto, ángel de amor,\nque en esta apartada orilla\nmás pura la luna brilla\ny se respira mejor?",
+    "definicion": "Redondilla. Octosílabos con rima consonante abrazada: amor – mejor (-or) y orilla – brilla (-illa).",
+    "ejemplo": "",
+    "autor": "José Zorrilla",
+    "truco": "",
+    "estrofa": "Redondilla"
+  },
+  {
     "id": "poe-machado-moscas",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1010,6 +1036,19 @@ const TARJETAS = [
     "esquema": "8a 8b 8a 8b",
     "poema": "Vosotras, las familiares,\ninevitables golosas,\nvosotras, moscas vulgares,\nme evocáis todas las cosas.",
     "definicion": "Cuarteta. Octosílabos con rima consonante alterna: familiares – vulgares (-ares) y golosas – cosas (-osas).",
+    "ejemplo": "",
+    "autor": "Antonio Machado",
+    "truco": "",
+    "estrofa": "Cuarteta"
+  },
+  {
+    "id": "poe-machado-recuerdo-infantil",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Recuerdo infantil",
+    "esquema": "8a 8b 8a 8b",
+    "poema": "Una tarde parda y fría\nde invierno. Los colegiales\nestudian. Monotonía\nde lluvia tras los cristales.",
+    "definicion": "Cuarteta. Octosílabos con rima consonante alterna: fría – monotonía (-ía) y colegiales – cristales (-ales).",
     "ejemplo": "",
     "autor": "Antonio Machado",
     "truco": "",
@@ -1025,6 +1064,19 @@ const TARJETAS = [
     "definicion": "Cuaderna vía (mester de clerecía). Cuatro alejandrinos con la misma rima consonante: nomnado – prado – poblado – cansado (-ado).",
     "ejemplo": "",
     "autor": "Gonzalo de Berceo",
+    "truco": "",
+    "estrofa": "Cuaderna vía"
+  },
+  {
+    "id": "poe-arcipreste-buen-amor",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Libro de buen amor",
+    "esquema": "14A 14A 14A 14A",
+    "poema": "Como dize Aristóteles, cosa es verdadera,\nel mundo por dos cosas trabaja: la primera,\npor aver mantenençia; la otra cosa era\npor aver juntamiento con fembra plazentera.",
+    "definicion": "Cuaderna vía. Cuatro alejandrinos con la misma rima consonante: verdadera – primera – era – plazentera (-era).",
+    "ejemplo": "",
+    "autor": "Arcipreste de Hita",
     "truco": "",
     "estrofa": "Cuaderna vía"
   },
@@ -1055,6 +1107,19 @@ const TARJETAS = [
     "estrofa": "Lira"
   },
   {
+    "id": "poe-san-juan-noche-oscura",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Noche oscura",
+    "esquema": "7a 11B 7a 7b 11B",
+    "poema": "En una noche oscura,\ncon ansias, en amores inflamada,\n¡oh dichosa ventura!,\nsalí sin ser notada,\nestando ya mi casa sosegada.",
+    "definicion": "Lira. Rima consonante: oscura – ventura (-ura) e inflamada – notada – sosegada (-ada).",
+    "ejemplo": "",
+    "autor": "San Juan de la Cruz",
+    "truco": "",
+    "estrofa": "Lira"
+  },
+  {
     "id": "poe-dario-sonatina",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1062,6 +1127,19 @@ const TARJETAS = [
     "esquema": "14A 14A 14B 14C 14C 14B",
     "poema": "La princesa está triste... ¿qué tendrá la princesa?\nLos suspiros se escapan de su boca de fresa,\nque ha perdido la risa, que ha perdido el color.\nLa princesa está pálida en su silla de oro,\nestá mudo el teclado de su clave sonoro;\ny en un vaso, olvidada, se desmaya una flor.",
     "definicion": "Sextina de alejandrinos. Rima consonante: princesa – fresa (-esa), oro – sonoro (-oro), color – flor (-or, final agudo).",
+    "ejemplo": "",
+    "autor": "Rubén Darío",
+    "truco": "",
+    "estrofa": "Sextina"
+  },
+  {
+    "id": "poe-dario-sonatina-2",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Sonatina (2.ª estrofa)",
+    "esquema": "14A 14A 14B 14C 14C 14B",
+    "poema": "El jardín puebla el triunfo de los pavos reales.\nParlanchina, la dueña dice cosas banales,\ny vestido de rojo piruetea el bufón.\nLa princesa no ríe, la princesa no siente;\nla princesa persigue por el cielo de Oriente\nla libélula vaga de una vaga ilusión.",
+    "definicion": "Sextina de alejandrinos. Rima consonante: reales – banales (-ales), siente – Oriente (-ente), bufón – ilusión (-ón, final agudo).",
     "ejemplo": "",
     "autor": "Rubén Darío",
     "truco": "",
@@ -1081,6 +1159,19 @@ const TARJETAS = [
     "estrofa": "Copla manriqueña"
   },
   {
+    "id": "poe-manrique-rios",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Nuestras vidas son los ríos",
+    "esquema": "8a 8b 4c 8a 8b 4c",
+    "poema": "Nuestras vidas son los ríos\nque van a dar en la mar,\nque es el morir;\nallí van los señoríos\nderechos a se acabar\ny consumir;",
+    "definicion": "Copla manriqueña. Rima consonante: ríos – señoríos (-íos), mar – acabar (-ar), morir – consumir (-ir).",
+    "ejemplo": "",
+    "autor": "Jorge Manrique",
+    "truco": "",
+    "estrofa": "Copla manriqueña"
+  },
+  {
     "id": "poe-ercilla-araucana",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1094,6 +1185,19 @@ const TARJETAS = [
     "estrofa": "Octava real"
   },
   {
+    "id": "poe-garcilaso-egloga-3",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Égloga III",
+    "esquema": "11A 11B 11A 11B 11A 11B 11C 11C",
+    "poema": "Aquella voluntad honesta y pura,\nilustre y hermosísima María,\nque en mí de celebrar tu hermosura,\ntu ingenio y tu valor estar solía,\na despecho y pesar de la ventura\nque por otro camino me desvía,\nestá y estará en mí tanto clavada,\ncuanto del cuerpo el alma acompañada.",
+    "definicion": "Octava real. Rima consonante: pura – hermosura – ventura (-ura), María – solía – desvía (-ía) y el pareado final clavada – acompañada (-ada).",
+    "ejemplo": "",
+    "autor": "Garcilaso de la Vega",
+    "truco": "",
+    "estrofa": "Octava real"
+  },
+  {
     "id": "poe-espronceda-pirata",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1101,6 +1205,19 @@ const TARJETAS = [
     "esquema": "8– 8a 8a 8b́ 8– 8c 8c 8b́",
     "poema": "Con diez cañones por banda,\nviento en popa, a toda vela,\nno corta el mar, sino vuela\nun velero bergantín;\nbajel pirata que llaman,\npor su bravura, el Temido,\nen todo mar conocido\ndel uno al otro confín.",
     "definicion": "Octavilla aguda. Rima consonante: vela – vuela (-ela), Temido – conocido (-ido) y bergantín – confín (-ín, agudos). Banda y llaman cuentan como libres (no riman en consonante).",
+    "ejemplo": "",
+    "autor": "José de Espronceda",
+    "truco": "",
+    "estrofa": "Octavilla"
+  },
+  {
+    "id": "poe-espronceda-pirata-2",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Canción del pirata (2.ª estrofa)",
+    "esquema": "8– 8a 8a 8b́ 8– 8c 8c 8b́",
+    "poema": "La luna en el mar riela,\nen la lona gime el viento,\ny alza en blando movimiento\nolas de plata y azul;\ny ve el capitán pirata,\ncantando alegre en la popa,\nAsia a un lado, al otro Europa,\ny allá a su frente Estambul.",
+    "definicion": "Octavilla aguda. Rima consonante: viento – movimiento (-ento), popa – Europa (-opa) y azul – Estambul (-ul, agudos). Riela y pirata quedan libres.",
     "ejemplo": "",
     "autor": "José de Espronceda",
     "truco": "",
@@ -1120,6 +1237,19 @@ const TARJETAS = [
     "estrofa": "Décima"
   },
   {
+    "id": "poe-calderon-segismundo",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "La vida es sueño (Segismundo)",
+    "esquema": "8a 8b 8b 8a 8a 8c 8c 8d 8d 8c",
+    "poema": "Apurar, cielos, pretendo,\nya que me tratáis así,\nqué delito cometí\ncontra vosotros naciendo;\naunque si nací, ya entiendo\nqué delito he cometido:\nbastante causa ha tenido\nvuestra justicia y rigor,\npues el delito mayor\ndel hombre es haber nacido.",
+    "definicion": "Décima (espinela). Rima consonante: pretendo – naciendo – entiendo (-endo), así – cometí (-í), cometido – tenido – nacido (-ido), rigor – mayor (-or).",
+    "ejemplo": "",
+    "autor": "Pedro Calderón de la Barca",
+    "truco": "",
+    "estrofa": "Décima"
+  },
+  {
     "id": "poe-quevedo-amor-constante",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1129,6 +1259,19 @@ const TARJETAS = [
     "definicion": "Soneto: dos cuartetos y dos tercetos. Rima consonante: postrera – lisonjera – ribera – severa (-era), día – mía – ardía – fría (-ía), sido – ardido – sentido (-ido), dado – cuidado – enamorado (-ado).",
     "ejemplo": "",
     "autor": "Francisco de Quevedo",
+    "truco": "",
+    "estrofa": "Soneto"
+  },
+  {
+    "id": "poe-lope-soneto-violante",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Soneto de repente",
+    "esquema": "11A 11B 11B 11A / 11A 11B 11B 11A / 11C 11D 11C / 11D 11C 11D",
+    "poema": "Un soneto me manda hacer Violante,\nque en mi vida me he visto en tanto aprieto;\ncatorce versos dicen que es soneto:\nburla burlando van los tres delante.\n\nYo pensé que no hallara consonante\ny estoy a la mitad de otro cuarteto;\nmas si me veo en el primer terceto,\nno hay cosa en los cuartetos que me espante.\n\nPor el primer terceto voy entrando,\ny parece que entré con pie derecho,\npues fin con este verso le voy dando.\n\nYa estoy en el segundo, y aun sospecho\nque voy los trece versos acabando;\ncontad si son catorce, y está hecho.",
+    "definicion": "Soneto. Rima consonante: Violante – delante – consonante – espante (-ante), aprieto – soneto – cuarteto – terceto (-eto), entrando – dando – acabando (-ando), derecho – sospecho – hecho (-echo).",
+    "ejemplo": "",
+    "autor": "Lope de Vega",
     "truco": "",
     "estrofa": "Soneto"
   },
@@ -1179,6 +1322,19 @@ const TARJETAS = [
     "esquema": "8– 8a 8– 8a…",
     "poema": "Verde que te quiero verde.\nVerde viento. Verdes ramas.\nEl barco sobre la mar\ny el caballo en la montaña.",
     "definicion": "Romance. Octosílabos con rima asonante en los pares: ramas – montaña (á-a). Los impares, verde y mar, quedan libres.",
+    "ejemplo": "",
+    "autor": "Federico García Lorca",
+    "truco": "",
+    "estrofa": "Romance"
+  },
+  {
+    "id": "poe-lorca-luna",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Romance de la luna, luna",
+    "esquema": "8– 8a 8– 8a…",
+    "poema": "La luna vino a la fragua\ncon su polisón de nardos.\nEl niño la mira mira.\nEl niño la está mirando.",
+    "definicion": "Romance. Octosílabos con rima asonante en los pares: nardos – mirando (á-o). Los impares, fragua y mira, quedan libres.",
     "ejemplo": "",
     "autor": "Federico García Lorca",
     "truco": "",

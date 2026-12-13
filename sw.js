@@ -1,4 +1,4 @@
-const VERSION = 'c5';
+const VERSION = 'c6';
 const scope = self.registration.scope;
 const CACHE = 'entre-lineas-' + VERSION + '-' + scope;
 const ASSETS = ['index.html', 'app.js', 'tarjetas.js', 'styles.css', 'manifest.webmanifest', 'icons/cartas.svg', 'icons/cartas-192.png', 'icons/cartas-512.png', 'icons/cartas-180.png', 'fonts/inter-latin-wght-normal.woff2'];

@@ -570,10 +570,13 @@ function render(clearFeedback = false) {
   const rearBody = element('div', '', 'rear-body');
   if (poem) {
     // Mazo de poemas: siempre el poema delante y su rima detrás (no tiene sentido al revés).
-    const quote = element('blockquote', poem, 'poem');
+    // Un verso por línea; si un verso no cabe, sigue con sangría para que se vea dónde acaba (y su rima).
+    const long = poem.length > 260;
+    const quote = element('blockquote', '', long ? 'poem long' : 'poem');
+    for (const line of poem.split('\n')) quote.append(element('span', line, line ? 'verse' : 'gap'));
     quote.append(element('cite', item.autor + ' · ' + item.nombre));
     front.append(quote);
-    rearBody.append(element('h2', scheme, 'scheme'));
+    rearBody.append(element('h2', scheme, scheme.length > 30 ? 'scheme small' : 'scheme'));
   } else if (scheme) {
     // Mazo de esquemas: el esquema métrico por un lado y el nombre de la estrofa por el otro.
     if (reverse) {
