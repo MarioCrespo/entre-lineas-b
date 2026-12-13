@@ -912,13 +912,39 @@ const TARJETAS = [
     "extra": "Combinación libre: este es solo un ejemplo."
   },
   {
+    "id": "poe-garcilaso-epistola-boscan",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Epístola a Boscán",
+    "esquema": "11– 11– 11– 11– 11–",
+    "poema": "Alargo y suelto a su placer la rienda,\nmucho más que al caballo, al pensamiento,\ny llévame a las veces por camino\ntan dulce y agradable que me hace\nolvidar el trabajo del pasado.",
+    "definicion": "Serie de versos blancos. Endecasílabos sin rima: rienda, pensamiento, camino, hace y pasado no riman entre sí.",
+    "ejemplo": "",
+    "autor": "Garcilaso de la Vega",
+    "truco": "",
+    "estrofa": "Serie de versos blancos"
+  },
+  {
+    "id": "poe-jovellanos-anfriso",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Epístola de Fabio a Anfriso",
+    "esquema": "11– 11– 11– 11– 11–",
+    "poema": "Salgo al ameno valle, subo al monte,\nsigo del claro río las corrientes,\nbusco la fresca y deleitosa sombra,\ncorro por todas partes, y no encuentro\nen parte alguna la quietud perdida.",
+    "definicion": "Serie de versos blancos. Endecasílabos sin rima: monte, corrientes, sombra, encuentro y perdida no riman entre sí.",
+    "ejemplo": "",
+    "autor": "Gaspar Melchor de Jovellanos",
+    "truco": "",
+    "estrofa": "Serie de versos blancos"
+  },
+  {
     "id": "poe-gongora-andeme",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
     "nombre": "Ándeme yo caliente",
     "esquema": "7a 7a",
     "poema": "Ándeme yo caliente\ny ríase la gente.",
-    "definicion": "Pareado. Dos heptasílabos con rima consonante: caliente – gente (-ente).",
+    "definicion": "Pareado. Dos heptasílabos con rima consonante: caliente – gente (-ente). Es el estribillo de una letrilla de Góngora.",
     "ejemplo": "",
     "autor": "Luis de Góngora",
     "truco": "",
@@ -938,6 +964,32 @@ const TARJETAS = [
     "estrofa": "Pareado"
   },
   {
+    "id": "poe-machado-el-que-espera",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Proverbios y cantares",
+    "esquema": "8a 8– 8a",
+    "poema": "El que espera desespera,\ndice la voz popular.\n¡Qué verdad tan verdadera!",
+    "definicion": "Tercerilla. Octosílabos con rima consonante entre el 1.º y el 3.º: desespera – verdadera (-era). Popular queda suelto.",
+    "ejemplo": "",
+    "autor": "Antonio Machado",
+    "truco": "",
+    "estrofa": "Tercerilla"
+  },
+  {
+    "id": "poe-machado-complementario",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Proverbios y cantares (Nuevas canciones)",
+    "esquema": "8a 8– 8a",
+    "poema": "Busca a tu complementario,\nque marcha siempre contigo,\ny suele ser tu contrario.",
+    "definicion": "Tercerilla. Octosílabos con rima consonante entre el 1.º y el 3.º: complementario – contrario (-ario). Contigo queda suelto.",
+    "ejemplo": "",
+    "autor": "Antonio Machado",
+    "truco": "",
+    "estrofa": "Tercerilla"
+  },
+  {
     "id": "poe-popular-casamiento",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -947,6 +999,19 @@ const TARJETAS = [
     "definicion": "Tercetillo. Arte menor con rima asonante entre el 1.º y el 3.º: casamiento – tengo (é-o). Camisa queda libre.",
     "ejemplo": "",
     "autor": "Popular",
+    "truco": "",
+    "estrofa": "Tercetillo"
+  },
+  {
+    "id": "poe-machado-projimo-espejo",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Proverbios y cantares (Nuevas canciones)",
+    "esquema": "8a 8– 8a",
+    "poema": "Busca en tu prójimo espejo;\npero no para afeitarte,\nni para teñirte el pelo.",
+    "definicion": "Tercetillo. Octosílabos con rima asonante entre el 1.º y el 3.º: espejo – pelo (é-o). Afeitarte queda suelto.",
+    "ejemplo": "",
+    "autor": "Antonio Machado",
     "truco": "",
     "estrofa": "Tercetillo"
   },
@@ -1081,6 +1146,32 @@ const TARJETAS = [
     "estrofa": "Cuaderna vía"
   },
   {
+    "id": "poe-zorrilla-larra",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "A la memoria desgraciada del joven literato D. Mariano José de Larra",
+    "esquema": "11A 11B 11A 11A 11B",
+    "poema": "Ese vago clamor que rasga el viento\nes la voz funeral de una campana:\nvano remedo del postrer lamento\nde un cadáver sombrío y macilento\nque en sucio polvo dormirá mañana.",
+    "definicion": "Quinteto. Endecasílabos con rima consonante: viento – lamento – macilento (-ento) y campana – mañana (-ana). Los dos últimos no riman entre sí.",
+    "ejemplo": "",
+    "autor": "José Zorrilla",
+    "truco": "",
+    "estrofa": "Quinteto"
+  },
+  {
+    "id": "poe-nervo-gratia-plena",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Gratia plena",
+    "esquema": "14A 14B́ 14A 14A 14B́",
+    "poema": "Todo en ella encantaba, todo en ella atraía:\nsu mirada, su gesto, su sonrisa, su andar...\nEl ingenio de Francia de su boca fluía.\nEra llena de gracia, como el Avemaría;\n¡quien la vio no la pudo ya jamás olvidar!",
+    "definicion": "Quinteto de alejandrinos. Rima consonante: atraía – fluía – Avemaría (-ía) y andar – olvidar (-ar, final agudo).",
+    "ejemplo": "",
+    "autor": "Amado Nervo",
+    "truco": "",
+    "estrofa": "Quinteto"
+  },
+  {
     "id": "poe-moratin-fiesta-toros",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1090,6 +1181,19 @@ const TARJETAS = [
     "definicion": "Quintilla. Octosílabos con rima consonante: famoso – coso – dichoso (-oso) y miedo – Toledo (-edo). Los dos últimos no riman entre sí.",
     "ejemplo": "",
     "autor": "Nicolás Fernández de Moratín",
+    "truco": "",
+    "estrofa": "Quintilla"
+  },
+  {
+    "id": "poe-zorrilla-don-juan-quintilla",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Don Juan Tenorio (relación de don Juan)",
+    "esquema": "8a 8b 8a 8b 8a",
+    "poema": "Por donde quiera que fui,\nla razón atropellé,\nla virtud escarnecí,\na la justicia burlé,\ny a las mujeres vendí.",
+    "definicion": "Quintilla. Octosílabos, todos agudos, con rima consonante: fui – escarnecí – vendí (-í) y atropellé – burlé (-é).",
+    "ejemplo": "",
+    "autor": "José Zorrilla",
     "truco": "",
     "estrofa": "Quintilla"
   },
@@ -1172,6 +1276,58 @@ const TARJETAS = [
     "estrofa": "Copla manriqueña"
   },
   {
+    "id": "poe-machado-cancion-mozas",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Canciones del alto Duero (Canción de mozas)",
+    "esquema": "7– 5a 7– 5a / 5b́ 7– 5b́",
+    "poema": "A la orilla del Duero,\nlindas peonzas,\nbailad, coloraditas\ncomo amapolas.\n\n¡Ay, garabí!...\nBailad, suene la flauta\ny el tamboril.",
+    "definicion": "Seguidilla compuesta. Heptasílabos y pentasílabos con rima asonante: peonzas – amapolas (ó-a) y garabí – tamboril (í, final agudo). Los heptasílabos quedan libres.",
+    "ejemplo": "",
+    "autor": "Antonio Machado",
+    "truco": "",
+    "estrofa": "Seguidilla"
+  },
+  {
+    "id": "poe-hernandez-nanas-cebolla",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Nanas de la cebolla",
+    "esquema": "7– 5a 7– 5a / 5b 7– 5b",
+    "poema": "La cebolla es escarcha\ncerrada y pobre:\nescarcha de tus días\ny de mis noches.\n\nHambre y cebolla:\nhielo negro y escarcha\ngrande y redonda.",
+    "definicion": "Seguidilla compuesta. Heptasílabos y pentasílabos con rima asonante: pobre – noches (ó-e) y cebolla – redonda (ó-a). Los heptasílabos quedan libres.",
+    "ejemplo": "",
+    "autor": "Miguel Hernández",
+    "truco": "",
+    "estrofa": "Seguidilla"
+  },
+  {
+    "id": "poe-mena-laberinto-fortuna",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Laberinto de Fortuna",
+    "esquema": "12A 12B 12B 12A 12A 12C 12C 12A",
+    "poema": "Mas bien acatada tu varia mudança,\npor ley te goviernas, maguer discrepante:\nca tu firmeza es non ser constante,\ntu temperamento es destemperança,\ntu más çierta orden es desordenança,\nes la tu regla ser muy enorme,\ntu conformidat es non ser conforme,\ntú desesperas a toda esperança.",
+    "definicion": "Copla de arte mayor. Versos de arte mayor (de medida irregular, en torno a 12 sílabas) con rima consonante: mudança – destemperança – desordenança – esperança (-ança), discrepante – constante (-ante), enorme – conforme (-orme).",
+    "ejemplo": "",
+    "autor": "Juan de Mena",
+    "truco": "",
+    "estrofa": "Copla de arte mayor"
+  },
+  {
+    "id": "poe-mena-macias",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Laberinto de Fortuna (canción de Macías)",
+    "esquema": "12A 12B 12B 12A 12A 12C 12C 12A",
+    "poema": "Amores me dieron corona de amores\npor que mi nombre por más bocas ande;\nentonçes non era mi mal menos grande\nquando me davan plazer sus dolores;\nvençen el seso los dulçes errores,\nmas no duran siempre segunt luego plazen;\npues me fizieron de mal que vos fazen,\nsabed al amor desamar, amadores.",
+    "definicion": "Copla de arte mayor. Versos de arte mayor (de medida irregular, en torno a 12 sílabas) con rima consonante: amores – dolores – errores – amadores (-ores), ande – grande (-ande), plazen – fazen (-azen).",
+    "ejemplo": "",
+    "autor": "Juan de Mena",
+    "truco": "",
+    "estrofa": "Copla de arte mayor"
+  },
+  {
     "id": "poe-ercilla-araucana",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1196,6 +1352,32 @@ const TARJETAS = [
     "autor": "Garcilaso de la Vega",
     "truco": "",
     "estrofa": "Octava real"
+  },
+  {
+    "id": "poe-becquer-tu-aliento",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Tu aliento es el aliento de las flores",
+    "esquema": "11– 11A 11A 11B́ 11– 11C 11C 11B́",
+    "poema": "Tu aliento es el aliento de las flores,\ntu voz es de los cisnes la armonía;\nes tu mirada el esplendor del día,\ny el color de la rosa es tu color.\nTú prestas nueva vida y esperanza\na un corazón para el amor ya muerto:\ntú creces de mi vida en el desierto\ncomo crece en un páramo la flor.",
+    "definicion": "Octava italiana. Endecasílabos con rima consonante: armonía – día (-ía), muerto – desierto (-erto) y color – flor (-or, agudos). Flores y esperanza quedan sueltos.",
+    "ejemplo": "",
+    "autor": "Gustavo Adolfo Bécquer",
+    "truco": "",
+    "estrofa": "Octava italiana"
+  },
+  {
+    "id": "poe-espronceda-estudiante",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "El estudiante de Salamanca",
+    "esquema": "11– 11A 11A 11B́ 11– 11C 11C 11B́",
+    "poema": "Y él, envuelto en sus secas coyunturas,\naun más sus nudos que se aprietan siente,\nbaña un mar de sudor su ardida frente,\ny crece en su impotencia su furor.\nPugna con ansia a desasirse en vano,\ny cuanto más airado forcejea,\ntanto más se le junta y le desea\nel rudo espectro que le inspira horror.",
+    "definicion": "Octava italiana. Endecasílabos con rima consonante: siente – frente (-ente), forcejea – desea (-ea) y furor – horror (-or, agudos). Coyunturas y vano quedan sueltos.",
+    "ejemplo": "",
+    "autor": "José de Espronceda",
+    "truco": "",
+    "estrofa": "Octava italiana"
   },
   {
     "id": "poe-espronceda-pirata",
@@ -1289,6 +1471,19 @@ const TARJETAS = [
     "estrofa": "Villancico"
   },
   {
+    "id": "poe-encina-mas-vale-trocar",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Más vale trocar",
+    "esquema": "6a 6b 6b / 6c 6a 6c 6a / 6a 6b 6b",
+    "poema": "Más vale trocar\nplazer por dolores\nque estar sin amores.\n\nEs vida perdida\nbivir sin amar\ny más es que vida\nsaberla emplear;\nmejor es penar\nsufriendo dolores\nque estar sin amores.",
+    "definicion": "Villancico de hexasílabos con rima consonante. Estribillo (trocar – dolores – amores), mudanza en cuarteta (perdida – vida, amar – emplear), verso de enlace (penar) y vuelta que rima con el estribillo (dolores – amores).",
+    "ejemplo": "",
+    "autor": "Juan del Encina",
+    "truco": "",
+    "estrofa": "Villancico"
+  },
+  {
     "id": "poe-quevedo-don-dinero",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1302,6 +1497,19 @@ const TARJETAS = [
     "estrofa": "Letrilla"
   },
   {
+    "id": "poe-gongora-andeme-letrilla",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Ándeme yo caliente (letrilla entera)",
+    "esquema": "7a 7a / 8b 8c 8c 8b 8b 8a 7a",
+    "poema": "Ándeme yo caliente\ny ríase la gente.\n\nTraten otros del gobierno\ndel mundo y sus monarquías,\nmientras gobiernan mis días\nmantequillas y pan tierno,\ny las mañanas de invierno\nnaranjada y aguardiente,\ny ríase la gente.",
+    "definicion": "Letrilla burlesca. Estribillo y estrofa con rima consonante: caliente – gente – aguardiente (-ente), gobierno – tierno – invierno (-ierno), monarquías – días (-ías). Acaba repitiendo el estribillo.",
+    "ejemplo": "",
+    "autor": "Luis de Góngora",
+    "truco": "",
+    "estrofa": "Letrilla"
+  },
+  {
     "id": "poe-popular-me-case-yo",
     "mazo": "Poemas: ¿qué rima tiene?",
     "grupo": "¿Qué rima tiene?",
@@ -1311,6 +1519,19 @@ const TARJETAS = [
     "definicion": "Zéjel. Estribillo pareado (yo – no), tres versos con la misma rima (segura – soltura – ventura) y una vuelta que rima con el estribillo (no). Rima consonante.",
     "ejemplo": "",
     "autor": "Popular (recogido por Gil Vicente)",
+    "truco": "",
+    "estrofa": "Zéjel"
+  },
+  {
+    "id": "poe-lope-aceituna",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "El villano en su rincón",
+    "esquema": "4a 7a / 8b 8b 8b 8a",
+    "poema": "¡Ay, Fortuna,\ncógeme esta aceituna!\n\nAceituna lisonjera,\nverde y tierna por de fuera,\ny por de dentro madera,\nfruta dura e importuna.",
+    "definicion": "Zéjel. Estribillo (Fortuna – aceituna), tres versos con la misma rima (lisonjera – fuera – madera) y vuelta que rima con el estribillo (importuna). Rima consonante.",
+    "ejemplo": "",
+    "autor": "Lope de Vega",
     "truco": "",
     "estrofa": "Zéjel"
   },
@@ -1339,6 +1560,32 @@ const TARJETAS = [
     "autor": "Federico García Lorca",
     "truco": "",
     "estrofa": "Romance"
+  },
+  {
+    "id": "poe-caro-italica",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "Canción a las ruinas de Itálica",
+    "esquema": "11A 11B 11C 11A 11B 11C 7c 7d 7d",
+    "poema": "Estos, Fabio, ¡ay dolor!, que ves ahora\ncampos de soledad, mustio collado,\nfueron un tiempo Itálica famosa.\nAquí de Cipión la vencedora\ncolonia fue; por tierra derribado\nyace el temido honor de la espantosa\nmuralla, y lastimosa\nreliquia es solamente\nde su invencible gente.",
+    "definicion": "Silva. Endecasílabos y heptasílabos con rima consonante: ahora – vencedora (-ora), collado – derribado (-ado), famosa – espantosa – lastimosa (-osa), solamente – gente (-ente).",
+    "ejemplo": "",
+    "autor": "Rodrigo Caro",
+    "truco": "",
+    "estrofa": "Silva"
+  },
+  {
+    "id": "poe-rioja-a-la-rosa",
+    "mazo": "Poemas: ¿qué rima tiene?",
+    "grupo": "¿Qué rima tiene?",
+    "nombre": "A la rosa",
+    "esquema": "7a 7b 7c 11C 11D 11D 11B 7a 7– 11A",
+    "poema": "Pura, encendida rosa,\némula de la llama\nque sale con el día,\n¿cómo naces tan llena de alegría\nsi sabes que la edad que te da el cielo\nes apenas un breve y veloz vuelo?\nY no valdrán las puntas de tu rama,\nni tu púrpura hermosa\na detener un punto\nla ejecución del hado presurosa.",
+    "definicion": "Silva. Heptasílabos y endecasílabos combinados libremente, con rima consonante: rosa – hermosa – presurosa (-osa), llama – rama (-ama), día – alegría (-ía), cielo – vuelo (-elo). Punto queda suelto.",
+    "ejemplo": "",
+    "autor": "Francisco de Rioja",
+    "truco": "",
+    "estrofa": "Silva"
   },
   {
     "id": "top-amor-post-mortem",
