@@ -643,7 +643,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-pareado",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Pareado",
     "esquema": "8a 8a",
@@ -654,7 +654,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-tercerilla",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Tercerilla",
     "esquema": "8a 8– 8a",
@@ -665,7 +665,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-cuarteto",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Cuarteto",
     "esquema": "11A 11B 11B 11A",
@@ -676,7 +676,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-serventesio",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Serventesio",
     "esquema": "11A 11B 11A 11B",
@@ -687,7 +687,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-redondilla",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Redondilla",
     "esquema": "8a 8b 8b 8a",
@@ -698,7 +698,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-cuarteta",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Cuarteta",
     "esquema": "8a 8b 8a 8b",
@@ -709,7 +709,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-cuaderna-via",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Cuaderna vía",
     "esquema": "14A 14A 14A 14A",
@@ -720,7 +720,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-quinteto",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Quinteto",
     "esquema": "11A 11B 11B 11A 11B",
@@ -731,7 +731,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-quintilla",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Quintilla",
     "esquema": "8a 8b 8b 8a 8b",
@@ -742,7 +742,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-lira",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Lira",
     "esquema": "7a 11B 7a 7b 11B",
@@ -753,7 +753,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-sextina",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Sextina",
     "esquema": "11A 11A 11B 11C 11C 11B",
@@ -764,7 +764,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-copla-manriquena",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Copla manriqueña",
     "esquema": "8a 8b 4c 8a 8b 4c",
@@ -776,7 +776,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-seguidilla",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Seguidilla",
     "esquema": "7– 5a 7– 5a 5b 7– 5b",
@@ -787,7 +787,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-copla-de-arte-mayor",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Copla de arte mayor",
     "esquema": "12A 12B 12B 12A 12A 12C 12C 12A",
@@ -798,7 +798,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-octava-real",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Octava real",
     "esquema": "11A 11B 11A 11B 11A 11B 11C 11C",
@@ -809,7 +809,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-octava-italiana",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Octava italiana",
     "esquema": "11– 11A 11A 11B́ 11– 11C 11C 11B́",
@@ -821,7 +821,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-octavilla",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Octavilla",
     "esquema": "8– 8a 8a 8b́ 8– 8c 8c 8b́",
@@ -833,7 +833,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-decima",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Décima",
     "esquema": "8a 8b 8b 8a 8a 8c 8c 8d 8d 8c",
@@ -845,7 +845,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-soneto",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Soneto",
     "esquema": "11A 11B 11B 11A / 11A 11B 11B 11A / 11C 11D 11C / 11D 11C 11D",
@@ -856,7 +856,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-zejel",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Zéjel",
     "esquema": "8a 8a / 8b 8b 8b 8a",
@@ -867,7 +867,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-romance",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Romance",
     "esquema": "8– 8a 8– 8a 8– 8a…",
@@ -878,7 +878,7 @@ const TARJETAS = [
   },
   {
     "id": "esq-serie-de-versos-blancos",
-    "mazo": "Esquemas",
+    "mazo": "Esquemas de estrofas",
     "grupo": "¿Qué estrofa es?",
     "nombre": "Serie de versos blancos",
     "esquema": "11– 11– 11– 11–…",
@@ -886,6 +886,30 @@ const TARJETAS = [
     "ejemplo": "",
     "autor": "",
     "truco": ""
+  },
+  {
+    "id": "esq-villancico",
+    "mazo": "Esquemas de estrofas",
+    "grupo": "¿Qué estrofa es?",
+    "nombre": "Villancico",
+    "esquema": "8a 8b 8b / 8c 8d 8d 8c / 8c 8b 8b",
+    "definicion": "Poema de octosílabos o hexasílabos con estribillo de dos a cuatro versos, mudanza en cuarteta o redondilla, enlace con la mudanza y vuelta que rima con el estribillo.",
+    "ejemplo": "",
+    "autor": "",
+    "truco": "",
+    "extra": "Estribillo / mudanza (redondilla) / enlace y vuelta. Puede variar."
+  },
+  {
+    "id": "esq-silva",
+    "mazo": "Esquemas de estrofas",
+    "grupo": "¿Qué estrofa es?",
+    "nombre": "Silva",
+    "esquema": "7a 11B 11A 7b 11C 11– 7c…",
+    "definicion": "Serie de heptasílabos y endecasílabos combinados libremente, con rima consonante y posibilidad de versos sueltos.",
+    "ejemplo": "",
+    "autor": "",
+    "truco": "",
+    "extra": "Combinación libre: este es solo un ejemplo."
   },
   {
     "id": "top-amor-post-mortem",

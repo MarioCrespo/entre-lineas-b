@@ -6,7 +6,7 @@ const confettiCanvas = $('#confetti');
 const decks = new Map([
   ['Figuras retóricas', ['“', '#6d4ae0']],
   ['Estrofas', ['¶', '#0f766e']],
-  ['Esquemas', ['≋', '#c2410c']],
+  ['Esquemas de estrofas', ['≋', '#c2410c']],
   ['Tópicos literarios', ['Æ', '#1d4ed8']]
 ]);
 // Mazos especiales: no son temas del libro, se forman con las tarjetas de todos los temas.
@@ -718,4 +718,12 @@ $('#reset').onclick = resetProgress;
 home();
 if (!window.Capacitor && ['https:', 'http:'].includes(location.protocol) && 'serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
+  // Cuando se publica una versión nueva, recargar una vez para que se vea sin tener que abrir la app dos veces.
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hadController || reloaded) return;
+    reloaded = true;
+    location.reload();
+  });
 }
