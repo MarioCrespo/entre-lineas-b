@@ -117,6 +117,7 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 999px; }
 .rear .label { background: var(--quote); color: var(--paper-muted); }
 .face h2 { margin: auto 0; padding: 18px 0; font-size: clamp(36px, 11vw, 54px); font-weight: 500; line-height: 1.02; letter-spacing: -.05em; overflow-wrap: break-word; hyphens: auto; }
 .rear h2 { margin: 0 0 6px; padding: 0; font-size: clamp(30px, 9vw, 42px); }
+.face h2.scheme { font-size: clamp(26px, 8vw, 38px); letter-spacing: 0; word-spacing: .25em; line-height: 1.35; hyphens: none; font-variant-numeric: tabular-nums; }
 .face p, .face blockquote { margin: 0; }
 .rear-body { display: flex; flex-direction: column; gap: 12px; margin: auto 0; padding: 18px 0 2px; }
 .face .definition { font-size: clamp(19px, 5.4vw, 23px); font-weight: 450; line-height: 1.32; letter-spacing: -.02em; }

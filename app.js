@@ -5,8 +5,8 @@ const card = $('#card');
 const confettiCanvas = $('#confetti');
 const decks = new Map([
   ['Figuras retóricas', ['“', '#6d4ae0']],
-  ['Métrica', ['≋', '#c2410c']],
   ['Estrofas', ['¶', '#0f766e']],
+  ['Esquemas', ['≋', '#c2410c']],
   ['Tópicos literarios', ['Æ', '#1d4ed8']]
 ]);
 // Mazos especiales: no son temas del libro, se forman con las tarjetas de todos los temas.
@@ -562,10 +562,20 @@ function render(clearFeedback = false) {
   const reverse = isReverseAt(session, n);
   const front = $('.front'), rear = $('.rear');
   front.classList.toggle('is-reverse', reverse);
-  front.replaceChildren(element('span', reverse ? '¿Qué concepto es?' : item.grupo, 'label'));
+  const scheme = item.esquema;
+  front.replaceChildren(element('span', reverse ? (scheme ? '¿Cuál es su esquema?' : '¿Qué concepto es?') : item.grupo, 'label'));
   rear.replaceChildren(element('span', specialDecks.has(deck) ? item.mazo + ' · ' + item.grupo : item.grupo, 'label'));
   const rearBody = element('div', '', 'rear-body');
-  if (reverse) {
+  if (scheme) {
+    // Mazo de esquemas: el esquema métrico por un lado y el nombre de la estrofa por el otro.
+    if (reverse) {
+      front.append(element('h2', item.nombre));
+      rearBody.append(element('h2', scheme, 'scheme'));
+    } else {
+      front.append(element('h2', scheme, 'scheme'));
+      rearBody.append(element('h2', item.nombre));
+    }
+  } else if (reverse) {
     definition(front, item);
     if (!item.ocultarEjemploAlReves) example(front, item, false);
     rearBody.append(element('h2', item.nombre));
@@ -574,8 +584,10 @@ function render(clearFeedback = false) {
   }
   if (item.alias) rearBody.append(element('p', item.alias, 'alias'));
   if (item.traduccion) rearBody.append(element('p', item.traduccion, 'translation'));
-  if (!reverse) definition(rearBody, item);
-  if (!reverse || item.ocultarEjemploAlReves) {
+  if (!reverse || scheme) definition(rearBody, item);
+  if (scheme) {
+    // Las cartas de esquemas no llevan ejemplo.
+  } else if (!reverse || item.ocultarEjemploAlReves) {
     example(rearBody, item);
   } else if (item.autor) {
     rearBody.append(element('cite', item.autor));
