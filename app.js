@@ -7,6 +7,7 @@ const decks = new Map([
   ['Figuras retóricas', ['“', '#6d4ae0']],
   ['Estrofas', ['¶', '#0f766e']],
   ['Esquemas de estrofas', ['≋', '#c2410c']],
+  ['Poemas: ¿qué rima tiene?', ['♪', '#4d7c0f']],
   ['Tópicos literarios', ['Æ', '#1d4ed8']]
 ]);
 // Mazos especiales: no son temas del libro, se forman con las tarjetas de todos los temas.
@@ -563,10 +564,17 @@ function render(clearFeedback = false) {
   const front = $('.front'), rear = $('.rear');
   front.classList.toggle('is-reverse', reverse);
   const scheme = item.esquema;
-  front.replaceChildren(element('span', reverse ? (scheme ? '¿Cuál es su esquema?' : '¿Qué concepto es?') : item.grupo, 'label'));
+  const poem = item.poema;
+  front.replaceChildren(element('span', reverse && !poem ? (scheme ? '¿Cuál es su esquema?' : '¿Qué concepto es?') : item.grupo, 'label'));
   rear.replaceChildren(element('span', specialDecks.has(deck) ? item.mazo + ' · ' + item.grupo : item.grupo, 'label'));
   const rearBody = element('div', '', 'rear-body');
-  if (scheme) {
+  if (poem) {
+    // Mazo de poemas: siempre el poema delante y su rima detrás (no tiene sentido al revés).
+    const quote = element('blockquote', poem, 'poem');
+    quote.append(element('cite', item.autor + ' · ' + item.nombre));
+    front.append(quote);
+    rearBody.append(element('h2', scheme, 'scheme'));
+  } else if (scheme) {
     // Mazo de esquemas: el esquema métrico por un lado y el nombre de la estrofa por el otro.
     if (reverse) {
       front.append(element('h2', item.nombre));
@@ -585,7 +593,9 @@ function render(clearFeedback = false) {
   if (item.alias) rearBody.append(element('p', item.alias, 'alias'));
   if (item.traduccion) rearBody.append(element('p', item.traduccion, 'translation'));
   if (!reverse || scheme) definition(rearBody, item);
-  if (scheme) {
+  if (poem) {
+    rearBody.append(element('cite', item.autor + ' · ' + item.nombre));
+  } else if (scheme) {
     // Las cartas de esquemas no llevan ejemplo.
   } else if (!reverse || item.ocultarEjemploAlReves) {
     example(rearBody, item);

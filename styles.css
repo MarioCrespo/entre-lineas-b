@@ -126,6 +126,8 @@ progress::-moz-progress-bar { background: var(--accent); border-radius: 999px; }
 .front.is-reverse > :last-child { margin-bottom: auto; }
 .face blockquote { padding: 14px 16px; border-radius: 20px; background: var(--quote); font-size: 16px; line-height: 1.5; }
 .front blockquote { background: rgba(0, 0, 0, .18); }
+.face blockquote.poem { margin: auto 0; white-space: pre-line; font-size: clamp(17px, 4.8vw, 20px); line-height: 1.45; }
+.face blockquote.poem cite { display: block; margin-top: 10px; white-space: normal; font-size: 14px; }
 .face cite { display: block; margin-top: 6px; font-size: 13px; font-weight: 600; font-style: normal; color: var(--paper-muted); }
 .front cite { color: #fff; }
 .face .alias, .face .translation { font-size: 16px; font-weight: 550; color: var(--paper-muted); margin-top: -6px; }
